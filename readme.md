@@ -3,7 +3,7 @@
 <br>I’m a final-year B.Sc. Data Science student at Thakur Shyam Narayan Degree College (Expected Graduation: 2027). Based in Mumbai, India, I am an AI/ML Engineer with a strong foundation in Machine Learning, Deep Learning, and RESTful API development (FastAPI). Passionate about solving real-world problems through data-driven approaches and scalable backend architecture.<br><br>
 
 - 🔭 **Current Work:** I am building robust AI solutions and interactive applications using Streamlit and FastAPI. 
-- 🌱 **Currently Learning:** Advanced MLOps tools like MLflow, Docker, and DVC (Data Version Control).
+- 🌱 **Currently Learning:** RAG , AI Agent and Agentic AI
 - 👯 **Collaboration:** I’m looking to collaborate on data science, Natural Language Processing (NLP), and AI-based projects.
 - 💬 **Ask me about:** Python, OOP, Deep Learning, TensorFlow, SQL, Power BI, and data analysis.
 - 📫 **Reach me at:** manishjaiswar292@gmail.com or +91 8879477408.
